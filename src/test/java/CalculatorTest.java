@@ -37,6 +37,6 @@ class CalculatorTest {
 
     @Test
     void solver() {
-        assertEquals(30, calculator.solver());
+        assertEquals(30, calculator.solver_AlexV384());
     }
 }
